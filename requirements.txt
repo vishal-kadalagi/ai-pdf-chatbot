@@ -1,0 +1,16 @@
+streamlit
+langchain>=0.0.300
+langchain-text-splitters
+langchain-community
+langchain-classic
+langchain-openai
+openai
+faiss-cpu
+tiktoken
+python-dotenv
+PyPDF2
+pdfplumber
+sentence-transformers
+huggingface_hub
+transformers
+langchain-huggingface
